@@ -1,5 +1,5 @@
 # Pydantic Data Validation
-Rev. 9 | Created: 2026-12-13 | Updated: 2026-12-16 KST | 기준: pydantic v2 (검증 버전 2.14.1)
+Rev. 9 | Created: 2026-12-13 | Updated: 2026-12-16 KST
 
 ## Contents
 1. [Purpose](#1-purpose)
