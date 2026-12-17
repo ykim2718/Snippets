@@ -1,5 +1,5 @@
 # Pydantic Data Validation
-Version 10 | Created: 2026-12-13 | Updated: 2026-12-16 KST
+Version 11 | Created: 2026-12-13 | Updated: 2026-12-17 CST
 
 ## Contents
 1. [Purpose](#1-purpose)
